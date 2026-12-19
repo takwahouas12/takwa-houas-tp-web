@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Lover | Restaurant à Tunis</title>
+  <meta name="description" content="Food Lover, restaurant fictif à Tunis : menu, présentation, galerie et formulaire de réservation de démonstration.">
+  <meta name="theme-color" content="#17110d">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="svg-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Food Lover, back to top">
+        <img src="images/logo.webp" alt="" width="44" height="36">
+        <span>Food Lover</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Special Offers</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="#reserve">Reserve a table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <picture class="hero-media">
+        <source media="(max-width: 700px)" srcset="images/hero-sm.webp" width="900" height="1000">
+        <img src="images/hero.webp" alt="A freshly baked pizza on a wooden board with herbs and cherry tomatoes" width="1800" height="1100" fetchpriority="high">
+      </picture>
+      <div class="container hero-inner">
+        <p class="eyebrow">Restaurant website concept</p>
+        <h1 id="hero-title">Good food, <em>made for sharing.</em></h1>
+        <p class="hero-lead">Wood-fired favourites, fresh bowls and slow breakfasts, served from morning until late.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reserve">Reserve a table</a>
+          <a class="btn btn-ghost" href="#menu">View the menu</a>
+        </div>
+        <p class="hero-note">Open daily &middot; Weekdays 8:00 am to 11:00 pm</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about-media reveal">
+          <img src="images/about.webp" alt="A chef in a striped apron plating a dish in the kitchen" width="1000" height="1250" loading="lazy">
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow eyebrow-dark">About us</p>
+          <h2 id="about-title">A table for every kind of appetite</h2>
+          <p>Food Lover is built around a simple idea: good ingredients, cooked with care and served generously. From a lazy weekend brunch to a late dinner with friends, the menu is designed to be shared.</p>
+          <p>Our kitchen keeps things honest. Dishes are cooked to order, flavours are balanced rather than loud, and there is always something for vegetarians and meat lovers alike.</p>
+          <ul class="about-points">
+            <li><strong>Cooked to order</strong><span>Every plate leaves the pass fresh.</span></li>
+            <li><strong>Made to share</strong><span>Big portions and easy-going service.</span></li>
+            <li><strong>Open late</strong><span>Breakfast through to after-dinner dessert.</span></li>
+          </ul>
+          <a class="btn btn-dark" href="#menu">Explore the menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section section-alt" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow-dark">Our menu</p>
+          <h2 id="menu-title">Fresh plates, all day</h2>
+          <p>A taste of what the kitchen does best. Prices are placeholders for this demo.</p>
+        </header>
+
+        <div class="menu-filters reveal" role="group" aria-label="Filter menu by category">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="breakfast" aria-pressed="false">Breakfast</button>
+          <button type="button" class="chip" data-filter="mains" aria-pressed="false">Mains</button>
+          <button type="button" class="chip" data-filter="bowls" aria-pressed="false">Bowls &amp; Salads</button>
+        </div>
+
+        <ul class="menu-grid" id="menu-grid">
+          <li class="menu-card reveal" data-category="breakfast">
+            <img src="images/pancakes.webp" alt="A tall stack of pancakes with syrup being poured over the top" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Buttermilk Pancakes <span class="price">9 TND</span></h3>
+              <p>Fluffy stack with maple syrup and fresh herbs.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="breakfast">
+            <img src="images/french-toast.webp" alt="French toast layered with blueberries and banana slices" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Berry French Toast <span class="price">11 TND</span></h3>
+              <p>Golden brioche, blueberries, banana and icing sugar.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="breakfast">
+            <img src="images/avocado-toast.webp" alt="Toast topped with avocado and halved boiled eggs on a dark plate" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Avocado &amp; Egg Toast <span class="price">10 TND</span></h3>
+              <p>Smashed avocado, boiled egg and sea salt on toasted bread.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="mains">
+            <img src="images/salmon.webp" alt="Seared salmon fillet with diced vegetables and a dark sauce" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Pan-Seared Salmon <span class="price">24 TND</span></h3>
+              <p>Crisp-skinned salmon with a fresh vegetable salsa.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="mains">
+            <img src="images/pork-chop.webp" alt="Roasted pork chop with potatoes and green beans" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Herb-Roasted Pork Chop <span class="price">22 TND</span></h3>
+              <p>Juicy chop with golden potatoes and greens.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="mains">
+            <img src="images/mixed-grill.webp" alt="A grilled platter of skewered meats with roasted peppers and dips" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Mixed Grill Platter <span class="price">32 TND</span></h3>
+              <p>Skewers, roasted peppers and dips, made for the table.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="mains">
+            <img src="images/skillet-pizza.webp" alt="A skillet pizza with melted cheese and toppings" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Skillet Pizza <span class="price">16 TND</span></h3>
+              <p>Thick, cheesy and baked until bubbling.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="mains">
+            <img src="images/meatballs.webp" alt="Meatballs served on a bed of leaves on a white plate" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Herb Meatballs <span class="price">14 TND</span></h3>
+              <p>Tender meatballs on fresh leaves, great to share.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="bowls">
+            <img src="images/harvest-bowl.webp" alt="A colourful bowl with avocado, chickpeas, tomatoes, radish and red cabbage" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Harvest Bowl <span class="price">13 TND</span></h3>
+              <p>Avocado, chickpeas, sweet potato and crisp vegetables.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="bowls">
+            <img src="images/power-bowl.webp" alt="A bowl of salmon, egg, corn and fresh vegetables seen from above" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Power Bowl <span class="price">15 TND</span></h3>
+              <p>Salmon, egg, corn and a rainbow of fresh vegetables.</p>
+            </div>
+          </li>
+          <li class="menu-card reveal" data-category="bowls">
+            <img src="images/kale-salad.webp" alt="A dark bowl of leafy salad with a glass of orange juice behind it" width="480" height="480" loading="lazy">
+            <div class="menu-card-body">
+              <h3>Citrus Leaf Salad <span class="price">11 TND</span></h3>
+              <p>Crisp leaves, shaved vegetables and a bright dressing.</p>
+            </div>
+          </li>
+        </ul>
+        <p class="note">Demo menu. Dishes and prices are fictional.</p>
+      </div>
+    </section>
+
+    <!-- Offers -->
+    <section class="section section-dark" id="offers" aria-labelledby="offers-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Special offers</p>
+          <h2 id="offers-title">Pasta favourites, for less</h2>
+          <p>Three house pastas at a special demo price.</p>
+        </header>
+
+        <ul class="offers-grid">
+          <li class="offer-card reveal">
+            <span class="badge">Demo offer</span>
+            <img src="images/offer1.webp" alt="Penne pasta with tomato sauce and fresh parsley on a white plate" width="260" height="260" loading="lazy">
+            <h3>Penne Pomodoro</h3>
+            <p>Penne in a slow tomato sauce with fresh parsley.</p>
+            <p class="offer-price"><del><span class="visually-hidden">Was </span>20 TND</del> <strong><span class="visually-hidden">Now </span>14 TND</strong></p>
+          </li>
+          <li class="offer-card reveal">
+            <span class="badge">Demo offer</span>
+            <img src="images/offer2.webp" alt="Vegetable pasta salad with broccoli, olives, tomato and feta" width="260" height="260" loading="lazy">
+            <h3>Garden Fusilli</h3>
+            <p>Vegetarian fusilli with broccoli, olives, tomato and feta.</p>
+            <p class="offer-price"><del><span class="visually-hidden">Was </span>20 TND</del> <strong><span class="visually-hidden">Now </span>14 TND</strong></p>
+          </li>
+          <li class="offer-card reveal">
+            <span class="badge">Demo offer</span>
+            <img src="images/offer3.webp" alt="Spaghetti with tomato sauce, basil and cubes of feta on a white plate" width="260" height="260" loading="lazy">
+            <h3>Spaghetti Basilico</h3>
+            <p>Spaghetti with tomato, fresh basil and crumbled feta.</p>
+            <p class="offer-price"><del><span class="visually-hidden">Was </span>20 TND</del> <strong><span class="visually-hidden">Now </span>14 TND</strong></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow-dark">Gallery</p>
+          <h2 id="gallery-title">A look at the table</h2>
+          <p>Select a photo to view it larger.</p>
+        </header>
+
+        <ul class="gallery-grid">
+          <li class="reveal"><button type="button" class="gallery-item" data-full="images/g-grill.webp" data-alt="Grilled skewers, roasted peppers and dips on a tray"><img src="images/mixed-grill.webp" alt="Grilled skewers, roasted peppers and dips on a tray" width="480" height="480" loading="lazy"></button></li>
+          <li class="reveal"><button type="button" class="gallery-item" data-full="images/g-bowl.webp" data-alt="A colourful harvest bowl with avocado and chickpeas"><img src="images/harvest-bowl.webp" alt="A colourful harvest bowl with avocado and chickpeas" width="480" height="480" loading="lazy"></button></li>
+          <li class="reveal"><button type="button" class="gallery-item" data-full="images/g-salad.webp" data-alt="A dark bowl of leafy salad next to a glass of orange juice"><img src="images/kale-salad.webp" alt="A dark bowl of leafy salad next to a glass of orange juice" width="480" height="480" loading="lazy"></button></li>
+          <li class="reveal"><button type="button" class="gallery-item" data-full="images/g-toast.webp" data-alt="Avocado and egg toast on a dark plate"><img src="images/avocado-toast.webp" alt="Avocado and egg toast on a dark plate" width="480" height="480" loading="lazy"></button></li>
+          <li class="reveal"><button type="button" class="gallery-item" data-full="images/g-power.webp" data-alt="A power bowl with salmon, egg and vegetables"><img src="images/power-bowl.webp" alt="A power bowl with salmon, egg and vegetables" width="480" height="480" loading="lazy"></button></li>
+          <li class="reveal"><button type="button" class="gallery-item" data-full="images/g-meatballs.webp" data-alt="Meatballs on fresh leaves with a fork"><img src="images/meatballs.webp" alt="Meatballs on fresh leaves with a fork" width="480" height="480" loading="lazy"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow-dark">Visit us</p>
+          <h2 id="contact-title">Contact &amp; reservations</h2>
+          <p>Adresse et coordonnées fictives utilisées pour ce projet pédagogique.</p>
+        </header>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <ul class="info-list">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                <div><h3>Address</h3><p>Tunis, Tunisia</p></div>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+                <div><h3>Phone</h3><p>+216 XX XXX XXX</p></div>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                <div><h3>Email</h3><p>contact@example.tn</p></div>
+              </li>
+            </ul>
+
+            <div class="hours">
+              <h3><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Opening hours</h3>
+              <dl>
+                <div><dt>Monday to Friday</dt><dd>8:00 am &ndash; 11:00 pm</dd></div>
+                <div><dt>Saturday &amp; Sunday</dt><dd>11:00 am &ndash; 1:00 am</dd></div>
+              </dl>
+              <dl class="service-times">
+                <div><dt>Breakfast</dt><dd>8:00 &ndash; 11:00 am (weekdays)</dd></div>
+                <div><dt>Lunch</dt><dd>12:00 &ndash; 4:00 pm</dd></div>
+                <div><dt>Dinner</dt><dd>6:00 pm until close</dd></div>
+                <div><dt>Dessert</dt><dd>All day</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <form class="reserve-form reveal" id="reserve" novalidate aria-labelledby="reserve-title">
+            <h3 id="reserve-title">Request a table <span class="badge badge-inline">Demo form</span></h3>
+            <p class="form-intro">Formulaire de démonstration : aucune réservation réelle ne sera envoyée.</p>
+
+            <div class="field">
+              <label for="r-name">Full name</label>
+              <input id="r-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="r-email">Email</label>
+              <input id="r-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="r-date">Date</label>
+                <input id="r-date" name="date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="r-time">Time</label>
+                <input id="r-time" name="time" type="time" required>
+              </div>
+              <div class="field">
+                <label for="r-guests">Guests</label>
+                <select id="r-guests" name="guests" required>
+                  <option value="1">1</option>
+                  <option value="2" selected>2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                  <option value="7">7</option>
+                  <option value="8">8+</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="r-notes">Notes <span class="optional">(optional)</span></label>
+              <textarea id="r-notes" name="notes" rows="3"></textarea>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">Envoyer la demande (démo)</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home" aria-label="Food Lover, back to top">
+        <img src="images/logo.webp" alt="" width="44" height="36" loading="lazy">
+        <span>Food Lover</span>
+      </a>
+      <p>Food Lover est un restaurant fictif situé à Tunis. Les plats, prix et coordonnées sont présentés à titre pédagogique.</p>
+    
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <figure>
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-close" aria-label="Close image viewer"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+    <button type="button" class="lb-btn lb-next" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+  </dialog>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
