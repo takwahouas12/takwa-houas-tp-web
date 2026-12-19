@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple and responsive task manager.">
+    <title>TaskBloom | To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="app">
+        <main class="container">
+            <header class="header">
+                <h1 class="title">🌸 TaskBloom 🌸</h1>
+                <p class="subtitle">Organize your day with ease and elegance.</p>
+            </header>
+
+            <section class="task-input-section" aria-labelledby="add-task-heading">
+                <h2 class="visually-hidden" id="add-task-heading">Add a task</h2>
+                <form id="taskForm" class="task-form">
+                    <div class="input-container">
+                        <label class="visually-hidden" for="taskInput">New task</label>
+                        <input type="text" id="taskInput" class="task-input"
+                            placeholder="Add a new task..." maxlength="200" autocomplete="off">
+                        <button type="submit" class="add-btn" id="addBtn" disabled>
+                            <span class="add-icon" aria-hidden="true">+</span>
+                            Add
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="stats-section" aria-label="Task statistics">
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <p class="stat-number" id="totalTasks">0</p>
+                        <p class="stat-label">Total Tasks</p>
+                        <span class="stat-emoji" aria-hidden="true">📝</span>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-number" id="pendingTasks">0</p>
+                        <p class="stat-label">Remaining</p>
+                        <span class="stat-emoji" aria-hidden="true">⏳</span>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-number stat-completed" id="completedTasks">0</p>
+                        <p class="stat-label">Completed</p>
+                        <span class="stat-emoji" aria-hidden="true">✅</span>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-number stat-progress" id="progressRate">0%</p>
+                        <p class="stat-label">Progress</p>
+                        <span class="stat-emoji" aria-hidden="true">🎯</span>
+                    </article>
+                </div>
+            </section>
+
+            <section class="filters-section" aria-label="Filter tasks">
+                <div class="filters-container">
+                    <div class="filter-buttons" role="group" aria-label="Task filters">
+                        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+                        <button class="filter-btn" type="button" data-filter="pending" aria-pressed="false">Active</button>
+                        <button class="filter-btn" type="button" data-filter="completed" aria-pressed="false">Completed</button>
+                    </div>
+                    <button id="clearCompletedBtn" class="clear-btn" type="button" hidden>
+                        Clear completed
+                    </button>
+                </div>
+            </section>
+
+            <section class="tasks-section" aria-label="Your tasks">
+                <ul id="tasksList" class="tasks-list"></ul>
+                <div id="emptyState" class="empty-state" role="status">
+                    <div class="empty-emoji" aria-hidden="true">🎀</div>
+                    <p class="empty-text">No tasks yet. Add one above!</p>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>Made for a peaceful productivity experience.</p>
+            </footer>
+        </main>
+    </div>
+
+    <div id="editModal" class="modal" hidden>
+        <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="editHeading">
+            <h2 id="editHeading">Edit task</h2>
+            <form id="editForm">
+                <label class="visually-hidden" for="editInput">Task text</label>
+                <input type="text" id="editInput" class="edit-input" maxlength="200" required>
+                <div class="modal-buttons">
+                    <button id="saveEditBtn" class="save-btn" type="submit">Save</button>
+                    <button id="cancelEditBtn" class="cancel-btn" type="button">Cancel</button>
+                </div>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
