@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, Helvetica, sans-serif; color: #202536; background: #f4f6fb; }
+body { max-width: 1000px; min-height: 100vh; margin: 0 auto; padding: 24px 16px; }
+.page-header { text-align: center; margin: 12px 0 24px; }
+h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 5vw, 2.6rem); }
+h2 { font-size: 1.1rem; text-align: center; }
+#game-message { min-height: 1.5em; color: #4c5872; }
+.game-area { max-width: 760px; margin: 0 auto; padding: 20px; background: #fff; border-radius: 18px; box-shadow: 0 8px 28px #26324a18; }
+.hands-row { display: flex; justify-content: space-around; align-items: center; gap: 20px; min-height: 230px; }
+.player-side, .computer-side { flex: 1; text-align: center; min-width: 0; }
+.player-side img, .computer-side img { display: block; width: min(100%, 210px); height: 155px; object-fit: contain; margin: 0 auto; }
+.mirror { transform: scaleX(-1); }
+.choices-area { text-align: center; }
+.choices { display: flex; justify-content: center; gap: 18px; margin: 18px 0 24px; }
+.choice-btn { width: 76px; height: 76px; padding: 8px; border: 2px solid #dce2ef; border-radius: 50%; background: #fff; cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.choice-btn img { width: 100%; height: 100%; object-fit: contain; }
+.choice-btn:hover, .choice-btn:focus-visible { transform: translateY(-3px); box-shadow: 0 5px 14px #26324a25; outline: 2px solid #5368b5; outline-offset: 3px; }
+.choice-btn:disabled { opacity: .55; cursor: wait; }
+.scoreboard { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 32px; margin: 12px 0; }
+.scoreboard p { font-weight: 600; }
+.scoreboard span { display: inline-block; min-width: 1.5em; text-align: center; }
+.restart { text-align: center; margin-top: 20px; }
+#restart-btn { padding: 11px 24px; border: 0; border-radius: 24px; background: #344b91; color: #fff; font-size: 1rem; cursor: pointer; }
+#restart-btn:hover, #restart-btn:focus-visible { background: #26396f; outline: 2px solid #5368b5; outline-offset: 3px; }
+footer { text-align: center; margin: 22px 0; color: #68738a; font-size: .85rem; }
+@keyframes bounce { 0%, 100% { transform: translateY(0) scaleX(var(--flip, 1)); } 50% { transform: translateY(-24px) scaleX(var(--flip, 1)); } }
+.shaking { animation: bounce .3s ease-in-out 3; }
+@media (max-width: 480px) { body { padding: 14px 10px; } .game-area { padding: 14px 10px; } .hands-row { min-height: 180px; gap: 8px; } .player-side img, .computer-side img { height: 120px; } .choice-btn { width: 64px; height: 64px; } .choices { gap: 12px; } .scoreboard { gap: 8px 16px; } }

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jeu pierre, feuille, ciseaux contre l'ordinateur.">
+  <title>Pierre – Feuille – Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1 id="game-title">Pierre – Feuille – Ciseaux</h1>
+    <p id="game-message" aria-live="polite">Choisissez pierre, feuille ou ciseaux pour commencer !</p>
+  </header>
+
+  <main class="game-area">
+    <section class="hands-row" aria-label="Choix des joueurs">
+      <div class="player-side">
+        <h2>Vous</h2>
+        <img id="player-hand" src="images/rock-left.png" alt="Votre choix : pierre">
+      </div>
+      <div class="computer-side">
+        <h2>Ordinateur</h2>
+        <img id="computer-hand" src="images/rock-left.png" alt="Choix de l'ordinateur : pierre" class="mirror">
+      </div>
+    </section>
+
+    <section class="choices-area" aria-label="Faire un choix">
+      <p>Faites votre choix :</p>
+      <div class="choices">
+        <button class="choice-btn" type="button" data-choice="rock" aria-label="Pierre"><img src="images/rock-button.png" alt=""></button>
+        <button class="choice-btn" type="button" data-choice="paper" aria-label="Feuille"><img src="images/paper-button.png" alt=""></button>
+        <button class="choice-btn" type="button" data-choice="scissors" aria-label="Ciseaux"><img src="images/scissors-button.png" alt=""></button>
+      </div>
+    </section>
+
+    <section class="scoreboard" aria-label="Scores">
+      <p>Gagné : <span id="player-score">0</span></p>
+      <p>Perdu : <span id="computer-score">0</span></p>
+      <p>Égalité : <span id="draw-score">0</span></p>
+    </section>
+
+    <div class="restart">
+      <button id="restart-btn" type="button">Recommencer</button>
+    </div>
+  </main>
+  <footer><p>Jeu Pierre – Feuille – Ciseaux</p></footer>
+</body>
+</html>
