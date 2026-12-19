@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple unit converter for length, mass and temperature.">
+    <meta name="theme-color" content="#4db8ac">
+    <title>Unit Converter</title>
+    <link rel="icon" type="image/webp" href="images/converter-icon.webp">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <img class="site-icon" src="images/converter-icon.webp" alt="Unit converter icon">
+        <div>
+            <h1>Unit Converter</h1>
+            <p>Convert length, mass and temperature with ease.</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="category-nav" aria-label="Conversion categories">
+            <button class="category-button active" type="button" data-category="length" aria-pressed="true">Length</button>
+            <button class="category-button" type="button" data-category="mass" aria-pressed="false">Mass</button>
+            <button class="category-button" type="button" data-category="temperature" aria-pressed="false">Temperature</button>
+        </nav>
+
+        <section class="converter-card" aria-labelledby="categoryTitle">
+            <div class="card-heading">
+                <p class="eyebrow">CONVERSION TOOL</p>
+                <h2 id="categoryTitle">Length Converter</h2>
+                <p class="card-description">Choose your units and enter the value you want to convert.</p>
+            </div>
+
+            <form id="converterForm" novalidate>
+                <div class="value-field">
+                    <label for="valueInput">Enter value</label>
+                    <input
+                        id="valueInput"
+                        name="value"
+                        type="number"
+                        step="any"
+                        inputmode="decimal"
+                        placeholder="e.g. 100"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="unit-fields">
+                    <div class="unit-field">
+                        <label for="fromUnit">From</label>
+                        <select id="fromUnit" name="fromUnit"></select>
+                    </div>
+
+                    <button class="swap-button" id="swapButton" type="button" aria-label="Swap units" title="Swap units">
+                        <span aria-hidden="true">⇄</span>
+                    </button>
+
+                    <div class="unit-field">
+                        <label for="toUnit">To</label>
+                        <select id="toUnit" name="toUnit"></select>
+                    </div>
+                </div>
+
+                <button class="convert-button" type="submit">Convert</button>
+            </form>
+
+            <section class="result-box" aria-labelledby="resultHeading">
+                <p class="result-label" id="resultHeading">Result</p>
+                <p class="result-value" id="result" aria-live="polite" aria-atomic="true">—</p>
+                <p class="result-message" id="resultMessage">Enter a value to see the result.</p>
+            </section>
+        </section>
+
+        <p class="page-note">A simple tool for everyday unit conversions.</p>
+    </main>
+</body>
+</html>
